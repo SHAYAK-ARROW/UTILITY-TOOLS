@@ -1,0 +1,8 @@
+Welcome To File Organizer
+
+This program will sort and move your files into different folders based on their file types.
+
+How to use:
+1. Choose '1' from the menu to start organizing.
+2. Note: This program works on the current folder only. 
+3. To organize another folder, copy the two program files into that specific folder and run them there.  
